@@ -3,149 +3,186 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Gallowmay</title>
-  <meta name="description" content="A local, offline reference manager for Windows and Mac: one library you check yourself, clean .bib files for every project, and your papers read and annotated beside them.">
-  <meta name="theme-color" content="#f7f6f0">
+  <title>Gallowmay · A home for your research</title>
+  <meta name="description" content="Keep your references, papers and ideas together. Gallowmay is a free, local reference manager for Windows and Mac, with PDF annotation, project bibliographies and Markdown notes.">
+  <meta name="theme-color" content="#f9fbf8">
   <link rel="icon" type="image/svg+xml" href="logo.svg?v=8f00fd1026">
-  <link rel="stylesheet" href="style.css?v=d03fa65e3b">
+  <link rel="stylesheet" href="style.css?v=d6e566f208">
+  <script src="media/site.js?v=5746a4902a" defer></script>
 </head>
-<body>
+<body class="home">
   <a class="skip" href="#main">Skip to content</a>
+  <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <symbol id="i-windows" viewBox="0 0 24 24"><path d="M3 5.2 10.5 4v7H3zm9.5-1.5L21 2.4V11h-8.5zM3 13h7.5v7L3 18.8zm9.5 0H21v8.6l-8.5-1.3z" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-apple" viewBox="0 0 24 24"><path d="M16.7 3.5c.8-1 1-2 1-2.5-1.2.1-2.5.8-3.2 1.6-.7.8-1.2 1.8-1.1 2.9 1.3.1 2.5-.6 3.3-2ZM20.5 17c-.5 1.2-.8 1.8-1.5 2.9-.9 1.3-2.1 2.9-3.5 2.9-1.3 0-1.7-.8-3.5-.8s-2.3.8-3.6.8c-1.3 0-2.5-1.5-3.4-2.8C2.5 16.4 2 11.7 3.6 9.2c1.1-1.8 2.8-2.8 4.5-2.8 1.4 0 2.4.8 3.5.8 1.1 0 2.3-.9 3.9-.9 1.4 0 2.9.8 4 2.1-3.5 1.9-3 6.9 1 8.6Z" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-sources" viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3M16 4a3 3 0 0 1 0 6M17 13a5 5 0 0 1 4 5v3"/></symbol>
+      <symbol id="i-library" viewBox="0 0 24 24"><path d="M3 4h4v16H3zM10 4h3v16h-3zM16 4l3-1 4 16-3 1z"/></symbol>
+      <symbol id="i-paper" viewBox="0 0 24 24"><path d="M14 3H5v18h14V8zM14 3v5h5M8 12h8M8 16h6"/></symbol>
+      <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7V4h7l2 3h9v13H3z"/></symbol>
+      <symbol id="i-pen" viewBox="0 0 24 24"><path d="m15 4 5 5M4 20l5-1L21 7a2 2 0 0 0-4-4L5 15zM4 20l1-5 4 4"/></symbol>
+      <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 3h8l10 10-8 8L3 11z"/><circle cx="7.5" cy="7.5" r="1"/></symbol>
+      <symbol id="i-git" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M6 7.5v9M18 8.5c0 6-12 2-12 8"/></symbol>
+      <symbol id="i-keyboard" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 9h.01M10 9h.01M14 9h.01M18 9h.01M6 12h.01M10 12h.01M14 12h.01M18 12h.01M7 16h10"/></symbol>
+      <symbol id="i-package" viewBox="0 0 24 24"><path d="m3 7 9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5v4"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+      <symbol id="i-expand" viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M8 21H3v-5"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
+      <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M4 9h13v8a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zM17 10h1a4 4 0 0 1 0 8h-1M7 3v2M11 2v3"/></symbol>
+    </defs>
+  </svg>
   <div class="page">
     <header class="masthead">
-      <a class="identity" href="./">
-        <img src="logo.svg?v=8f00fd1026" alt="" width="38" height="38">
-        <span>Gallowmay</span>
-      </a>
-      <nav aria-label="Main">
-        <a href="#features">Features</a>
-        <a href="whats-new.html">Releases</a>
-        <a href="#installing">Installing</a>
-      </nav>
+      <a class="identity" href="index.html" aria-label="Gallowmay home"><img src="logo.svg?v=8f00fd1026" alt="" width="36" height="36"><span>Gallowmay</span></a>
+      <nav aria-label="Main"><a href="#features">Features</a><a href="whats-new.html">Releases</a><a href="#installing">Installing</a><a class="nav-download" href="#download">Get Gallowmay</a></nav>
     </header>
-
     <main id="main">
       <section class="hero" aria-labelledby="hero-title">
-        <div>
-          <p class="byline">An independent tool by Thomas Chambers · formerly Reference Manager</p>
-          <h1 id="hero-title">Keep your references<br>in order.</h1>
-          <p class="lead">Build one library, use it across projects, and read your papers alongside it.</p>
-          <p class="description">A local, offline reference manager for Windows and Mac. You check the details; it keeps your papers and bibliographies organised.</p>
-          <p class="coffee">
-            <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6h8.5v4.5a3 3 0 0 1-3 3h-2.5a3 3 0 0 1-3-3z"/><path d="M11 7.5h1.25a1.75 1.75 0 0 1 0 3.5H11"/><path d="M5.5 2.5V4M8 2.5V4"/></svg>
-            <span>If it saves you an evening of fixing a bibliography, you can <a href="https://ko-fi.com/thomaschambers0970">buy me a coffee</a>. Thank you!</span>
-          </p>
+        <a class="release-badge" href="whats-new.html#0-9-0"><span>In development</span> Meet Gallowmay 0.9.0</a>
+        <h1 id="hero-title">Your research.<br> <em>All in its place.</em></h1>
+        <p class="lead">A home for your references, papers and ideas.<br class="desktop-break"> From the first interesting paper to the final bibliography.</p>
+        <div class="download" id="download" aria-label="Download Gallowmay">
+          <a class="download-link primary" id="windows" href="https://github.com/ThomasChambers15243/Gallowmay/releases/download/v0.9.0/Gallowmay_0.9.0_x64-setup.exe"><svg class="icon" aria-hidden="true"><use href="#i-windows"/></svg><span>Download for Windows</span></a>
+          <a class="download-link" id="mac" href="https://github.com/ThomasChambers15243/Gallowmay/releases/download/v0.9.0/Gallowmay_0.9.0_macOS.dmg"><svg class="icon" aria-hidden="true"><use href="#i-apple"/></svg><span>Download for Mac</span></a>
         </div>
-        <aside class="download" id="download" aria-labelledby="download-title">
-          <p class="development">In development</p>
-          <h2 id="download-title">Try Gallowmay</h2>
-          <a class="download-link primary" id="windows" href="https://github.com/ThomasChambers15243/Gallowmay/releases/download/v0.9.0/Gallowmay_0.9.0_x64-setup.exe"><span>Download for Windows</span><span aria-hidden="true">↓</span></a>
-          <a class="download-link" id="mac" href="https://github.com/ThomasChambers15243/Gallowmay/releases/download/v0.9.0/Gallowmay_0.9.0_macOS.dmg"><span>Download for Mac</span><span aria-hidden="true">↓</span></a>
-          <p class="compatibility">Windows 10 / 11 · macOS 11 or later<br>Free to use. <a href="#installing">Installation help</a></p>
-        </aside>
+        <p class="compatibility">Free to use. Works offline. Your library stays yours.</p>
+        <p class="system-requirements">Windows 10 / 11 · macOS 11 or later · <a href="#installing">Installation help</a></p>
       </section>
-
-      <div class="release-line">
-        <p><span class="release-label">Latest release</span> <strong>0.9.0</strong> <span class="date"><time datetime="2026-11-25">25 November 2026</time></span></p>
-        <a href="whats-new.html#0-9-0">What’s new <span aria-hidden="true">→</span></a>
-      </div>
-
-      <section class="feature-section" id="features" aria-labelledby="features-title">
-        <div class="section-intro">
-          <h2 id="features-title">From your first paper<br>to the final bibliography.</h2>
-          <p>References, projects and PDFs belong together. Keep them in one place, with the details under your control.</p>
-          <div class="built">
-            <h3>How it’s built</h3>
-            <p><strong>Mostly in Rust.</strong> A Rust core holds your library and does the work: the SQLite database, BibTeX, templates, keys, search, backups and the citation styles, with hayagriva from the Typst project. Tauri makes it a small desktop app for Windows and Mac, with a React and TypeScript interface and pdf.js for reading papers.</p>
+      <section class="showcase" aria-label="Explore Gallowmay">
+        <div class="showcase-topline">
+          <p class="eyebrow">A little more space to think</p>
+          <div class="gallery-tabs" aria-label="App views" hidden>
+            <button type="button" id="tab-library" aria-controls="view-library"><svg class="icon" aria-hidden="true"><use href="#i-library"/></svg>Library</button>
+            <button type="button" id="tab-projects" aria-controls="view-projects"><svg class="icon" aria-hidden="true"><use href="#i-folder"/></svg>Your projects</button>
+            <button type="button" id="tab-sketches" aria-controls="view-sketches"><svg class="icon" aria-hidden="true"><use href="#i-pen"/></svg>Your sketches</button>
+            <button type="button" id="tab-sources" aria-controls="view-sources"><svg class="icon" aria-hidden="true"><use href="#i-sources"/></svg>Your sources</button>
           </div>
         </div>
-        <div class="feature-list">
-          <article>
-            <h3>One master library</h3>
-            <p>Store each reference once. Type it in or paste BibTeX, check it in the form, and save; title suggestions and duplicate checks keep the library tidy. People and venues have pages of their own.</p>
-          </article>
-          <article>
-            <h3>Bibliographies for each project</h3>
-            <p>Group references by project and export clean <code>.bib</code> files laid out by your own templates, kept up to date as you work. Citation keys stay put. CSL-JSON, RIS, Typst and 79 citation styles too. A project keeps its own papers as well: drag one onto it.</p>
-          </article>
-          <article>
-            <h3>Papers beside their references</h3>
-            <p>Read and annotate PDFs in the app, highlighting in any colour, and roll highlights that read as one passage into one note. Drop them in, or let a watched folder bring them; hover a citation to see what it cites, and follow who cites whom in a graph. A preprint and the published version sit together, in the order you choose.</p>
-          </article>
-          <article>
-            <h3>Organised the same way everywhere</h3>
-            <p>Categories and tags for references, papers, people and venues. A paper is filed with its reference, so the library and your PDFs stay in step. Drag things onto them, and drag one category inside another.</p>
-          </article>
-          <article>
-            <h3>Works packages</h3>
-            <p>A lab’s or a colleague’s project in one file, with its references, notes and, if they choose, the PDFs. A <code>.bib</code> file exported from Zotero, Mendeley or JabRef comes in the same way, with its PDFs. Each opens as a project, and a reference joins your library only once you have checked it.</p>
-          </article>
-          <article>
-            <h3>Notes, sketches and a timeline</h3>
-            <p>Markdown notes that cite your references, written as they read if you like, with an outline of their headings, sketch boards for planning, a timeline of what you did when, and a browser tab for finding papers. Put a paper and its notes side by side, in two windows as narrow as you need.</p>
-          </article>
-          <article>
-            <h3>Quick from the keyboard</h3>
-            <p>Keys for reading and marking up papers, a code editor’s keys for writing notes in Markdown, and keys for tabs and pages. Change any of them in Settings; Ctrl+/ (⌘/ on a Mac) lists those of the page you’re on.</p>
-          </article>
-          <article>
-            <h3>Your library in git</h3>
-            <p>An extension keeps the whole library but the PDFs in a git repository of your own: a history to go back through, branches, and the same library on every computer. Keep the PDFs in a folder that Google Drive, Dropbox or iCloud syncs, and everything follows you. Nothing to install: git is built in.</p>
-          </article>
+        <div class="gallery">
+          <div class="gallery-panel library-panel" id="view-library">
+            <div class="library-tabs" aria-label="Explore your library" hidden><button type="button" id="tab-library-references" aria-controls="library-references">Library</button><button type="button" id="tab-library-papers" aria-controls="library-papers">Papers</button></div>
+            <figure id="library-references">
+              <div class="screenshot-frame"><img src="media/library.webp?v=d387a8b0ca" alt="Gallowmay’s library, with references organised alongside categories and tags" width="3000" height="1658" fetchpriority="high"></div>
+              <figcaption><p><strong>One library. Every line of inquiry.</strong> Keep your references organised, searchable and ready for your next project.</p><button class="expand-image" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>View larger</button></figcaption>
+            </figure>
+            <figure id="library-papers">
+              <div class="screenshot-frame"><img src="media/reader.webp?v=5df5efd045" alt="Gallowmay’s Papers collection, organised by reading status, categories and tags" width="3000" height="1658" loading="lazy"></div>
+              <figcaption><p><strong>Stay close to the source.</strong> Read and annotate your papers in the same place you keep their references. <a href="#pdf-viewer">Explore the PDF viewer</a></p><button class="expand-image" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>View larger</button></figcaption>
+            </figure>
+          </div>
+          <figure class="gallery-panel" id="view-projects">
+            <div class="screenshot-frame"><img src="media/projects.webp?v=eb8b476d4f" alt="A Gallowmay project with its own collection of references" width="3000" height="1658" loading="lazy"></div>
+            <figcaption><p><strong>A place for each project.</strong> Build a bibliography from your library, with citation keys that stay put.</p><button class="expand-image" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>View larger</button></figcaption>
+          </figure>
+          <figure class="gallery-panel" id="view-sketches">
+            <div class="screenshot-frame"><img src="media/sketches.webp?v=a0531660f4" alt="A sketch board in Gallowmay for mapping connections between research ideas" width="3000" height="1735" loading="lazy"></div>
+            <figcaption><p><strong>Give the idea some room.</strong> Map connections, plan a project and think visually on a sketch board.<span class="image-credit">Paper excerpts: Fradkin et al. and Joeres et al. · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="paper-credits.html#isoclr">Sources &amp; changes</a></span></p><button class="expand-image" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>View larger</button></figcaption>
+          </figure>
+          <div class="gallery-panel sources-panel" id="view-sources">
+            <div class="source-tabs" aria-label="Explore your sources" hidden><button type="button" id="tab-people" aria-controls="source-people">People</button><button type="button" id="tab-venues" aria-controls="source-venues">Venues &amp; abbreviations</button></div>
+            <figure id="source-people"><div class="screenshot-frame"><img src="media/people.webp?v=380c1bd897" alt="People in Gallowmay, with authors connected to their references" width="3000" height="1658" loading="lazy"></div><figcaption><p><strong>Get to know your sources.</strong> Keep the people behind your papers connected to their work.</p><button class="expand-image" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>View larger</button></figcaption></figure>
+            <figure id="source-venues"><div class="screenshot-frame"><img src="media/venues.webp?v=9bb13c208f" alt="Venues and abbreviations in Gallowmay, organising publication names and their short forms" width="3000" height="1658" loading="lazy"></div><figcaption><p><strong>Every journal, consistently named.</strong> Keep venues and their abbreviations in order across your library.</p><button class="expand-image" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>View larger</button></figcaption></figure>
+          </div>
         </div>
       </section>
+      <div class="release-line"><p><span class="release-label">Latest release</span> <strong>0.9.0</strong> <span class="date"><time datetime="2026-11-25">25 November 2026</time></span></p><a href="whats-new.html#0-9-0">Read the release notes</a></div>
+      <section class="workflow-section" id="features" aria-labelledby="features-title">
+        <div class="section-heading"><p class="eyebrow">Less housekeeping. More headspace.</p><h2 id="features-title">Follow the idea.<br>Keep everything together.</h2><p>References, reading and writing are parts of the same work.<br class="desktop-break"> Give them a place where they belong together.</p></div>
+        <div class="workflow-grid">
+          <article><span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-library"/></svg></span><h3>Collect once. Find it again.</h3><p>Add a reference or paste BibTeX, check the details, and save. Title suggestions, duplicate checks, categories and tags keep a growing library in order.</p></article>
+          <article><span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-pen"/></svg></span><h3>Read with your ideas in reach.</h3><p>Keep PDFs beside their references. Highlight a passage, write a Markdown note, and put your paper and your thinking side by side.</p></article>
+          <article><span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-folder"/></svg></span><h3>Make the bibliography yours.</h3><p>Reuse references across projects. Export clean <code>.bib</code> files with your own templates, or choose from 79 citation styles. Your citation keys stay stable.</p></article>
+        </div>
+        <div class="formats"><span>Fits the way you write</span><span>BibTeX</span><span>CSL-JSON</span><span>RIS</span><span>Typst</span><span>Markdown</span></div>
+      </section>
+      <section class="reference-section" id="adding-references" aria-labelledby="reference-title">
+        <div class="reference-intro"><p class="eyebrow">Adding references</p><h2 id="reference-title">Add a reference.<br>Check the details.</h2><p>Type the details or paste BibTeX, then review the reference before saving it. Authors, publication details and citation keys stay together in one panel.</p></div>
+        <figure class="reference-example">
+          <div class="reference-crop"><img src="media/reference-entry.webp?v=5f7992232e" alt="Gallowmay’s reference entry panel with a citation filled from BibTeX, editable author and publication fields, and an Add to library button" width="2674" height="1958" loading="lazy"></div>
+          <figcaption><strong>The reference panel</strong><button class="expand-image" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>View larger</button></figcaption>
+        </figure>
+      </section>
+      <section class="thinking-section" id="notes-and-timeline" aria-labelledby="thinking-title">
+        <div class="thinking-intro">
+          <div><p class="eyebrow">Notes &amp; timeline</p><h2 id="thinking-title">Keep a little more<br>of your thinking.</h2></div>
+          <p>Write notes with citations from your library. Follow your research activity through time, and find the thread when you come back.</p>
+        </div>
+        <div class="thinking-gallery">
+          <div class="thinking-tabs" aria-label="Explore notes and timeline" hidden>
+            <button type="button" id="thinking-tab-notes" aria-controls="thinking-notes">Notes</button>
+            <button type="button" id="thinking-tab-timeline" aria-controls="thinking-timeline">Timeline</button>
+          </div>
+          <div class="gallery">
+            <figure class="gallery-panel" id="thinking-notes">
+              <div class="screenshot-frame"><img src="media/notes.webp?v=618a7b88c2" alt="Gallowmay’s Markdown notes editor with reference citations and an outline of the note’s headings" width="3000" height="1735" loading="lazy"></div>
+              <figcaption><p><strong>Give your thoughts a place to grow.</strong> Write in Markdown, cite your references and navigate longer notes by their headings.<span class="image-credit">Figure and excerpt: Fradkin et al., <cite>Splicing Up Your Predictions</cite> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="paper-credits.html#isoclr">Credits</a></span></p><button class="expand-image" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>View larger</button></figcaption>
+            </figure>
+            <figure class="gallery-panel" id="thinking-timeline">
+              <div class="screenshot-frame"><img src="media/timeline.webp?v=f2498c4125" alt="Gallowmay’s Timeline showing research activity across dated cards, with filters for the library or a project" width="3000" height="1658" loading="lazy"></div>
+              <figcaption><p><strong>See how the work unfolded.</strong> Revisit references, reading and paper notes across your library or one project. Zoom in to find the moment you need.</p><button class="expand-image" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>View larger</button></figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+      <section class="reading-section" id="pdf-viewer" aria-labelledby="reading-title">
+        <div class="reading-intro"><div><p class="eyebrow">A PDF viewer that thinks with you</p><h2 id="reading-title">Keep the thought.<br>Keep your place.</h2></div><p>Adjust a highlight. Join the passages that belong together. Check a reference or an appendix without leaving the paragraph you’re reading.</p></div>
+        <div class="viewer-tour">
+          <div class="viewer-controls" aria-label="Explore PDF viewer features" hidden>
+            <button id="viewer-tab-roll" type="button" aria-controls="viewer-roll"><strong>Roll</strong><span>Two useful passages, unrelated text in between. Join just the highlights into one note and leave the distraction behind.</span></button>
+            <button id="viewer-tab-tools" type="button" aria-controls="viewer-tools"><strong>Adjust</strong><span>Drag a highlight’s ends to cover more or less text, or split it in two. Refine your selection as your thinking develops.</span></button>
+            <button id="viewer-tab-colours" type="button" aria-controls="viewer-colours"><strong>Colour groups</strong><span>Name your colours: key claims, questions, methods. Set a colour group for your library, a project or one paper.</span></button>
+            <button id="viewer-tab-images" type="button" aria-controls="viewer-images"><strong>Image highlights</strong><span>Keep figures and tables alongside the passages you highlight.</span></button>
+            <button id="viewer-tab-reference" type="button" aria-controls="viewer-reference"><strong>Reference previews</strong><span>Preview a citation’s reference as you read. Follow the source without losing your train of thought.</span></button>
+            <button id="viewer-tab-appendix" type="button" aria-controls="viewer-appendix"><strong>Appendix previews</strong><span>Open a linked appendix in a floating preview. Keep it open beside the passage you’re reading.</span></button>
+          </div>
+          <div class="viewer-panels">
+            <figure class="viewer-panel" id="viewer-roll"><div class="viewer-crop"><img src="media/reader-roll.webp?v=82fed7fac4" alt="Two nonadjacent green highlights joined by a curved connector and combined into one note, omitting the unhighlighted text between them" width="3000" height="1735" loading="lazy"></div><figcaption><strong>One idea. Two passages. One note.</strong> Roll keeps the useful parts together, without the text in between. <button class="expand-image" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>View larger</button><span class="image-credit">Paper: Fradkin et al., <cite>Orthrus</cite> (bioRxiv v3) · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="paper-credits.html#orthrus">Credits</a></span></figcaption></figure>
+            <figure class="viewer-panel" id="viewer-tools"><div class="viewer-crop"><img src="media/reader-adjust.webp?v=a24a3e0262" alt="A highlight in Adjust mode with draggable ends and the Split control" width="3000" height="1735" loading="lazy"></div><figcaption><strong>Get the passage just right.</strong> Drag a highlight’s ends to include more or less text, or split it into two. <button class="expand-image" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>View larger</button><span class="image-credit">Paper: Fradkin et al., <cite>Orthrus</cite> (bioRxiv v3) · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="paper-credits.html#orthrus">Credits</a></span></figcaption></figure>
+            <figure class="viewer-panel" id="viewer-colours"><div class="viewer-crop"><img src="media/colour-groups.webp?v=fe8d78e470" alt="Gallowmay’s colour group palette with a meaning assigned to each highlight colour" width="3000" height="1735" loading="lazy"></div><figcaption><strong>Colour groups.</strong> Give each colour a meaning, with a group for your library, a project or an individual paper. <button class="expand-image" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>View larger</button><span class="image-credit">Paper: Fradkin et al., <cite>Orthrus</cite> (bioRxiv v3) · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="paper-credits.html#orthrus">Credits</a></span></figcaption></figure>
+            <figure class="viewer-panel" id="viewer-images"><div class="viewer-crop"><img src="media/reader-images.webp?v=9f1915d02d" alt="A highlighted figure in Gallowmay’s PDF viewer, saved alongside text highlights in the notes panel" width="3000" height="1735" loading="lazy"></div><figcaption><strong>Keep the picture, too.</strong> Highlight a figure or table and keep it alongside your text highlights and notes. <button class="expand-image" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>View larger</button><span class="image-credit">Paper: Fradkin et al., <cite>Orthrus</cite> (bioRxiv v3) · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="paper-credits.html#orthrus">Credits</a></span></figcaption></figure>
+            <figure class="viewer-panel" id="viewer-reference"><div class="viewer-crop"><img src="media/reader-reference.webp?v=cb53922451" alt="A reference preview card open over the paper in Gallowmay" width="3000" height="1658" loading="lazy"></div><figcaption><strong>Reference previews.</strong> See what a citation points to, right where you are. <button class="expand-image" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>View larger</button><span class="image-credit">Paper: Fradkin et al., <cite>Splicing Up Your Predictions</cite> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="paper-credits.html#isoclr">Credits</a></span></figcaption></figure>
+            <figure class="viewer-panel" id="viewer-appendix"><div class="viewer-crop"><img src="media/reader-appendix.webp?v=104f1ba48f" alt="An appendix displayed in a floating preview box above the current PDF page" width="3000" height="1658" loading="lazy"></div><figcaption><strong>Appendix previews.</strong> Open a linked appendix in a floating preview and pin it beside the passage you’re reading. <button class="expand-image" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>View larger</button><span class="image-credit">Paper: Fradkin et al., <cite>Splicing Up Your Predictions</cite> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="paper-credits.html#isoclr">Credits</a></span></figcaption></figure>
+          </div>
 
+        </div>
+        <p class="viewer-footnote">Real research, in Gallowmay. <span class="tour-instruction" hidden>Select a feature to take a closer look.</span></p>
+      </section>
       <section class="local-section" aria-labelledby="local-title">
-        <h2 id="local-title">Your library stays<br>on your computer.</h2>
-        <div>
-          <p>Your database, PDFs and annotations are kept together in one folder. Save the whole library as a <code>.zip</code> to back it up or move it to another computer.</p>
-          <p>By itself, the app only asks this website whether a new version is out, which you can turn off. Web pages load only in the browser tabs you open.</p>
+        <div class="local-copy"><p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg>Local by design</p><h2 id="local-title">Your work.<br>Your computer.</h2><p>Your database, PDFs and annotations live together in one folder. Work offline, back up your library as a <code>.zip</code>, and take it with you when you move computers.</p><p class="local-detail">Automatic update checks are optional. Online extensions and browser tabs connect when you choose to use them.</p></div>
+        <div class="library-folder" aria-label="Your library folder contains references, papers and annotations, and notes">
+          <div class="folder-top"><svg class="icon" aria-hidden="true"><use href="#i-folder"/></svg><span>My research library</span><span class="folder-location">On your computer</span></div>
+          <div class="folder-row"><svg class="icon" aria-hidden="true"><use href="#i-library"/></svg><span>References &amp; bibliographies</span><svg class="icon folder-check" aria-hidden="true"><use href="#i-check"/></svg></div>
+          <div class="folder-row"><svg class="icon" aria-hidden="true"><use href="#i-paper"/></svg><span>Papers &amp; annotations</span><svg class="icon folder-check" aria-hidden="true"><use href="#i-check"/></svg></div>
+          <div class="folder-row"><svg class="icon" aria-hidden="true"><use href="#i-pen"/></svg><span>Notes &amp; ideas</span><svg class="icon folder-check" aria-hidden="true"><use href="#i-check"/></svg></div>
+          <p>A folder you own. A library you can take with you.</p>
         </div>
       </section>
-
-      <section class="practical" id="installing" aria-labelledby="install-title">
-        <div>
-          <h2 id="install-title">Installing &amp; updating</h2>
-          <p>The installers are not code-signed yet, so your computer asks you to approve them the first time.</p>
-          <details>
-            <summary>Windows</summary>
-            <p>Run the installer on 64-bit Windows 10 or 11. If SmartScreen says “Windows protected your PC”, click <strong>More info</strong>, then <strong>Run anyway</strong>.</p>
-          </details>
-          <details>
-            <summary>Mac</summary>
-            <p>Open the <code>.dmg</code> and drag Gallowmay into Applications. It runs on Apple silicon and Intel Macs with macOS 11 or later.</p>
-            <p>The app is not signed with an Apple developer certificate, so macOS refuses it the first time: try to open it once, then click <strong>Open Anyway</strong> in System Settings → Privacy &amp; Security. On macOS 14 or earlier, Control-click the app and choose <strong>Open</strong>.</p>
-            <p>If macOS says the app “is damaged”, run <code>xattr -dr com.apple.quarantine "/Applications/Gallowmay.app"</code> in Terminal and open it again.</p>
-          </details>
-          <details>
-            <summary>Updating</summary>
-            <p>A few seconds after it starts, the app says when a new version is out, and <strong>Update and restart</strong> in Settings → Updates installs it. On Windows the app closes, shows a progress bar for a few seconds and opens again; on a Mac the new version takes the old one’s place in Applications and opens. Updating never touches your library, papers or settings.</p>
-            <p>Gallowmay was called Reference Manager before 0.8.0. Reference Manager 0.7.11 or later updates to Gallowmay as it would to any new version: Gallowmay takes its place, its shortcuts open Gallowmay, and your library, papers and settings stay as they are.</p>
-            <p>Versions before 0.7.11 don’t look for new versions on this website. Update one of those by hand once: on Windows, run the new installer; on a Mac, quit the app and drag the new version into Applications, replacing the old one.</p>
-          </details>
+      <section class="details-section" aria-labelledby="details-title">
+        <div class="details-heading"><p class="eyebrow">The thoughtful little things</p><h2 id="details-title">Built for the way<br>research actually happens.</h2></div>
+        <div class="details-grid">
+          <article><svg class="icon" aria-hidden="true"><use href="#i-tag"/></svg><div><h3>A familiar kind of order</h3><p>Use categories and tags across references, papers, people and venues. Drag things into place; your papers follow their references.</p></div></article>
+          <article><svg class="icon" aria-hidden="true"><use href="#i-package"/></svg><div><h3>Bring your work with you</h3><p>Import a <code>.bib</code> export from Zotero, Mendeley or JabRef, with its PDFs. Share a project as a works package, then review what joins your library.</p></div></article>
+          <article><svg class="icon" aria-hidden="true"><use href="#i-keyboard"/></svg><div><h3>Keep your hands on the keys</h3><p>Customisable shortcuts for reading, writing and moving around. Press Ctrl+/ (⌘/ on Mac) to see the shortcuts for your current page.</p></div></article>
+          <article><svg class="icon" aria-hidden="true"><use href="#i-git"/></svg><div><h3>A history of your thinking</h3><p>An optional extension keeps your library in your own git repository. Sync PDFs separately with a folder in iCloud, Dropbox or Google Drive.</p></div></article>
         </div>
-        <aside class="follow" aria-labelledby="follow-title">
-          <h2 id="follow-title">Follow the development</h2>
-          <p>Gallowmay is a work in progress. Each release lists what changed, and problems are welcome as issues. To hear of new versions, watch the repository on GitHub (Watch → Custom → Releases).</p>
-          <a href="whats-new.html">What changed in each version <span aria-hidden="true">→</span></a>
-          <a href="https://github.com/ThomasChambers15243/Gallowmay">Follow on GitHub <span aria-hidden="true">↗</span></a>
-          <a href="https://github.com/ThomasChambers15243/Gallowmay/issues">Report a problem <span aria-hidden="true">↗</span></a>
-        </aside>
+      </section>
+      <section class="practical" id="installing" aria-labelledby="install-title">
+        <div class="install-intro"><p class="eyebrow">Make yourself at home</p><h2 id="install-title">A few minutes to<br>a tidier library.</h2><p>Free to use on Windows and Mac. Gallowmay is still in development, and the installers aren’t code-signed yet. Your computer will ask you to approve the first opening.</p><a class="text-link" href="#download">Get Gallowmay 0.9.0</a></div>
+        <div class="install-guides">
+          <details><summary><span><svg class="icon" aria-hidden="true"><use href="#i-windows"/></svg>Installing on Windows</span><span class="disclosure" aria-hidden="true"></span></summary><p>Run the installer on 64-bit Windows 10 or 11. If SmartScreen says “Windows protected your PC”, click <strong>More info</strong>, then <strong>Run anyway</strong>.</p></details>
+          <details><summary><span><svg class="icon" aria-hidden="true"><use href="#i-apple"/></svg>Installing on Mac</span><span class="disclosure" aria-hidden="true"></span></summary><p>Open the <code>.dmg</code> and drag Gallowmay into Applications. It runs on Apple silicon and Intel Macs with macOS 11 or later.</p><p>The app is not signed with an Apple developer certificate, so macOS refuses it the first time: try to open it once, then click <strong>Open Anyway</strong> in System Settings → Privacy &amp; Security. On macOS 14 or earlier, Control-click the app and choose <strong>Open</strong>.</p><p>If macOS says the app “is damaged”, run <code>xattr -dr com.apple.quarantine "/Applications/Gallowmay.app"</code> in Terminal and open it again.</p></details>
+          <details><summary><span>Keeping up to date</span><span class="disclosure" aria-hidden="true"></span></summary><p>A few seconds after it starts, the app says when a new version is out. <strong>Update and restart</strong> in Settings → Updates installs it. On Windows the app closes, shows a progress bar and opens again; on a Mac the new version takes the old one’s place in Applications and opens. Updating never touches your library, papers or settings.</p></details>
+          <details><summary><span>Coming from Reference Manager?</span><span class="disclosure" aria-hidden="true"></span></summary><p>Gallowmay was called Reference Manager before 0.8.0. Reference Manager 0.7.11 or later updates to Gallowmay as it would to any new version: Gallowmay takes its place, its shortcuts open Gallowmay, and your library, papers and settings stay as they are.</p><p>Versions before 0.7.11 don’t look for new versions on this website. Update one of those by hand once: on Windows, run the new installer; on a Mac, quit the app and drag the new version into Applications, replacing the old one.</p></details>
+        </div>
+      </section>
+      <section class="maker" aria-labelledby="maker-title">
+        <div class="maker-mark"><img src="logo.svg?v=8f00fd1026" alt="" width="48" height="48"></div>
+        <div><p class="eyebrow">Independent, and a work in progress</p><h2 id="maker-title">By Thomas Chambers.</h2><p>Built mostly in Rust, with a small Tauri desktop app. If Gallowmay saves you an evening of fixing a bibliography, a coffee is always appreciated.</p><div class="maker-links"><a href="https://ko-fi.com/thomaschambers0970"><svg class="icon" aria-hidden="true"><use href="#i-coffee"/></svg>Buy me a coffee</a><a href="https://github.com/ThomasChambers15243/Gallowmay">Follow on GitHub</a><a href="https://github.com/ThomasChambers15243/Gallowmay/issues">Report a problem</a></div></div>
       </section>
     </main>
-
-    <footer>
-      <p>© 2026 Thomas Chambers · <a href="https://ko-fi.com/thomaschambers0970">Buy me a coffee</a></p>
-      <p>Free to use, under this <a href="licence.html">licence</a> · The source code is not published.</p>
-    </footer>
+    <footer><a class="identity" href="index.html"><img src="logo.svg?v=8f00fd1026" alt="" width="26" height="26"><span>Gallowmay</span></a><p>© 2026 Thomas Chambers<br><a href="paper-credits.html">Paper credits</a></p><p>Free to use, under this <a href="licence.html">licence</a>.<br>The source code is not published.</p></footer>
   </div>
-
-  <script>
-    // A Mac gets the Mac download as the filled-in button; anything else keeps Windows.
-    if (/Mac/.test(navigator.platform) || /Macintosh/.test(navigator.userAgent)) {
-      document.getElementById("windows").classList.remove("primary");
-      document.getElementById("mac").classList.add("primary");
-    }
-  </script>
+  <dialog class="image-dialog" aria-label="Gallowmay screenshot"><div class="dialog-toolbar"><p>Gallowmay · <span id="dialog-caption">Your library</span></p><div class="dialog-actions"><button type="button" class="dialog-zoom" aria-pressed="false">Zoom in</button><button type="button" class="dialog-close" aria-label="Close screenshot"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div></div><div class="dialog-image"></div><p class="dialog-credit" hidden></p><p class="dialog-hint">Use × or Escape to close</p></dialog>
 </body>
 </html>
