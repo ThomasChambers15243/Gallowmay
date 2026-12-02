@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Extensions · Gallowmay</title>
+  <meta name="description" content="Explore Gallowmay’s ten optional extensions: citation graphs, reference lookup, Git, Recap, Knowledge Bank, typing practice and more. Built in, ready when you need them.">
+  <meta name="theme-color" content="#f9fbf8">
+  <link rel="icon" type="image/svg+xml" href="logo.svg?v=8f00fd1026">
+  <link rel="stylesheet" href="style.css?v=e1e6089b64">
+  <script src="media/site.js?v=0a1ac076ea" defer></script>
+</head>
+<body class="extensions-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M8 21H3v-5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  </defs></svg>
+  <div class="page">
+    <header class="masthead">
+      <a class="identity" href="index.html" aria-label="Gallowmay home"><img src="logo.svg?v=8f00fd1026" alt="" width="36" height="36"><span>Gallowmay</span></a>
+      <nav aria-label="Main"><a href="index.html#features">Features</a><a href="whats-new.html">Releases</a><a href="extensions.html" aria-current="page">Extensions</a><a href="index.html#installing">Installing</a><a class="nav-download" href="index.html#download">Get Gallowmay</a></nav>
+    </header>
+    <main id="main">
+      <section class="extensions-hero" aria-labelledby="extensions-title">
+        <p class="eyebrow">Extensions</p>
+        <h1 id="extensions-title">A little more.<br><em>Only when you need it.</em></h1>
+        <p class="lead">Follow a connection. Revisit an idea. Make room for a new habit.<br class="desktop-break"> Ten optional tools, already built into Gallowmay.</p>
+        <a class="extensions-enable" href="#enable-extensions"><span class="extension-switch" aria-hidden="true"></span>Turn them on in <strong>Settings · Extensions</strong></a>
+      </section>
+      <div class="extensions-index">
+        <p>Find your next useful tool</p>
+        <nav aria-label="Extension groups"><a href="#read-discover">Read &amp; discover</a><a href="#think-practise">Think &amp; practise</a><a href="#connect-keep">Connect &amp; keep</a></nav>
+      </div>
+      <section class="extension-group" id="read-discover" aria-labelledby="read-title">
+        <div class="extension-heading"><h2 id="read-title">Follow the thread.</h2><p>Find the next paper, fill in the details and see how the work connects.</p></div>
+        <div class="extension-grid">
+          <article class="extension-card" id="citation-graph">
+            <figure data-caption="Citation graph · illustrated example"><img src="media/extensions/citation-graph.svg?v=177d3aa89e" alt="An illustrated network of papers connected by citations" width="640" height="360" fetchpriority="high"><figcaption><span>Illustrated example</span><button class="expand-image" type="button" aria-label="Enlarge Citation graph illustration" hidden><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>View larger</button></figcaption></figure>
+            <div class="extension-copy"><div class="extension-labels"><span>Works offline</span><span>Library &amp; projects</span></div><h3>Citation graph</h3><p>See which of your papers cite each other. Follow the links across your library or focus on one project, then select a paper to explore what it cites and what cites it.</p><p class="extension-detail">Built from the reference lists in your PDFs.</p></div>
+          </article>
+          <article class="extension-card" id="lookup">
+            <figure data-caption="Look references up · illustrated example"><img src="media/extensions/lookup.svg?v=e39d68924c" alt="An identifier leading to a reference form, ready to review before saving" width="640" height="360" loading="lazy"><figcaption><span>Illustrated example</span><button class="expand-image" type="button" aria-label="Enlarge reference lookup illustration" hidden><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>View larger</button></figcaption></figure>
+            <div class="extension-copy"><div class="extension-labels"><span>Online when you ask</span></div><h3>Look references up</h3><p>Start with a DOI, arXiv number, ISBN or PubMed ID. Let Gallowmay fill in the reference, then check the details against the paper before adding it to your library.</p><p class="extension-detail">Uses DOI services, arXiv, Open Library and PubMed. Nothing is saved by itself.</p></div>
+          </article>
+          <article class="extension-card" id="related">
+            <figure data-caption="Search related · illustrated example"><img src="media/extensions/related.svg?v=d1632c3fc4" alt="A search combining a subject, person and venue to find related papers" width="640" height="360" loading="lazy"><figcaption><span>Illustrated example</span><button class="expand-image" type="button" aria-label="Enlarge Search related illustration" hidden><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>View larger</button></figcaption></figure>
+            <div class="extension-copy"><div class="extension-labels"><span>Online when you ask</span></div><h3>Search related</h3><p>Start from a paper, a person, a subject or a venue. Search several places together, then review a reference, add a PDF or bring in both.</p><p class="extension-detail">OpenAlex and arXiv results appear in the app. Other sources open in browser tabs.</p></div>
+          </article>
+          <article class="extension-card" id="feeds">
+            <figure data-caption="Feeds · illustrated example"><img src="media/extensions/feeds.svg?v=1159b5825e" alt="An illustrated reading inbox with new work from categories, followed people and watched references" width="640" height="360" loading="lazy"><figcaption><span>Illustrated example</span><button class="expand-image" type="button" aria-label="Enlarge Feeds illustration" hidden><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>View larger</button></figcaption></figure>
+            <div class="extension-copy"><div class="extension-labels"><span>Online · checks daily</span><span class="extension-prototype">Prototype</span></div><h3>Feeds</h3><p>An inbox for new work in your arXiv categories, by people you follow and citing papers you watch. Open what interests you and review it before it joins your library.</p><p class="extension-detail">Uses arXiv and OpenAlex. Still a prototype: broad categories can bring more papers than you want.</p></div>
+          </article>
+        </div>
+      </section>
+      <section class="extension-group" id="think-practise" aria-labelledby="think-title">
+        <div class="extension-heading"><h2 id="think-title">Keep the thinking going.</h2><p>Remember what you learned, find where you left off and practise with your own words.</p></div>
+        <div class="extension-grid">
+          <article class="extension-card" id="knowledge-bank">
+            <figure data-caption="Knowledge Bank · illustrated example"><img src="media/extensions/knowledge-bank.svg?v=a582e23474" alt="The term baseline in an original note, with a definition beside it" width="640" height="360" loading="lazy"><figcaption><span>Illustrated example</span><button class="expand-image" type="button" aria-label="Enlarge Knowledge Bank illustration" hidden><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>View larger</button></figcaption></figure>
+            <div class="extension-copy"><div class="extension-labels"><span>Works offline</span></div><h3>Knowledge Bank</h3><p>A vocabulary in your own words. Define a term once, then look it up while reading a paper or writing a note. Dotted underlines keep the words you have defined within reach.</p><p class="extension-detail">Option-click on Mac, or Alt-click on Windows, to read or write a definition.</p></div>
+          </article>
+          <article class="extension-card" id="recap">
+            <figure data-caption="Recap · illustrated example"><img src="media/extensions/recap.svg?v=baf7ceec2d" alt="An illustrated weekly recap of reading, notes and sketch activity" width="640" height="360" loading="lazy"><figcaption><span>Illustrated example</span><button class="expand-image" type="button" aria-label="Enlarge Recap illustration" hidden><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>View larger</button></figcaption></figure>
+            <div class="extension-copy"><div class="extension-labels"><span>Works offline</span><span>Library &amp; projects</span></div><h3>Recap</h3><p>Pick a day, a week or a month and see the work you did: papers read, passages highlighted, notes written and sketches explored. Each item takes you back to the work itself.</p><p class="extension-detail">Focus on one project, or copy the whole recap as Markdown.</p></div>
+          </article>
+          <article class="extension-card extension-card-wide" id="typing">
+            <figure data-caption="Typing practice · illustrated example"><img src="media/extensions/typing.svg?v=afedcddffb" alt="An original practice sentence with completed and remaining text above a keyboard" width="640" height="360" loading="lazy"><figcaption><span>Illustrated example</span><button class="expand-image" type="button" aria-label="Enlarge Typing practice illustration" hidden><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>View larger</button></figcaption></figure>
+            <div class="extension-copy"><div class="extension-labels"><span>Works offline</span></div><h3>Typing practice</h3><p>Practise on something you actually want to read. Turn prose from your papers and notes into typing sessions, track speed and accuracy, and find the keys and letter pairs that slow you down.</p><p class="extension-detail">The trainer works with copies and keeps its own document library.</p></div>
+          </article>
+        </div>
+      </section>
+      <section class="extension-group" id="connect-keep" aria-labelledby="connect-title">
+        <div class="extension-heading"><h2 id="connect-title">Make your library go further.</h2><p>Keep a history, connect your tools and follow a shared collection as it grows.</p></div>
+        <div class="extension-grid">
+          <article class="extension-card extension-card-wide" id="git">
+            <figure data-caption="Git · illustrated example"><img src="media/extensions/git.svg?v=49f82e92d2" alt="A library history with saved versions and a branch for a new line of research" width="640" height="360" loading="lazy"><figcaption><span>Illustrated example</span><button class="expand-image" type="button" aria-label="Enlarge Git illustration" hidden><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>View larger</button></figcaption></figure>
+            <div class="extension-copy"><div class="extension-labels"><span>Your own repository</span></div><h3>Git</h3><p>Give your library a history you can return to. Save versions, explore a branch and keep the same library on your computers, using a repository or folder you control.</p><p class="extension-detail">PDFs stay outside Git and can sync separately. Repository credentials stay in this computer’s keychain.</p></div>
+          </article>
+          <article class="extension-card" id="connections">
+            <figure data-caption="Connections from other programs · illustrated example"><img src="media/extensions/connections.svg?v=d712a18724" alt="A writing tool and a local script connecting to a Gallowmay library on the same computer" width="640" height="360" loading="lazy"><figcaption><span>Illustrated example</span><button class="expand-image" type="button" aria-label="Enlarge local connections illustration" hidden><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>View larger</button></figcaption></figure>
+            <div class="extension-copy"><div class="extension-labels"><span>On this computer</span></div><h3>Connections from other programs</h3><p>Let another tool search your library, cite a reference, add a PDF or send reference details to the review form. Build the connection into your own workflow.</p><p class="extension-detail">Each program needs its own token. The connection listens only on this computer.</p></div>
+          </article>
+          <article class="extension-card" id="packages-web">
+            <figure data-caption="Works packages from the web · illustrated example"><img src="media/extensions/packages-web.svg?v=e06966c6ec" alt="A shared reading-group package with an update to review and personal notes kept" width="640" height="360" loading="lazy"><figcaption><span>Illustrated example</span><button class="expand-image" type="button" aria-label="Enlarge works packages illustration" hidden><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg>View larger</button></figcaption></figure>
+            <div class="extension-copy"><div class="extension-labels"><span>Online · checks weekly</span></div><h3>Works packages from the web</h3><p>Subscribe to a shared collection at its web address and open it as a project. When a new version arrives, review what changes before bringing it in.</p><p class="extension-detail">References you adopted, notes you edited and PDFs you highlighted stay yours.</p></div>
+          </article>
+        </div>
+      </section>
+      <section class="extension-start" id="enable-extensions" aria-labelledby="enable-title">
+        <div><p class="eyebrow">Already in Gallowmay</p><h2 id="enable-title">Choose what fits.<br>Leave room for the work.</h2></div>
+        <div><p>Open <strong>Settings → Extensions</strong> and switch on the tools you want. They start off, and you can turn them off again while keeping their settings.</p><p>Each extension says when it connects to the internet. Tools that work locally stay on your computer.</p><a class="download-link" href="index.html#download">Get Gallowmay 0.9.0</a></div>
+      </section>
+      <p class="extension-art-note">The illustrations on this page use original artwork and invented example content, rather than paper excerpts or third-party images.</p>
+    </main>
+    <footer><a class="identity" href="index.html"><img src="logo.svg?v=8f00fd1026" alt="" width="26" height="26"><span>Gallowmay</span></a><p>© 2026 Thomas Chambers<br><a href="paper-credits.html">Paper credits</a></p><p>Free to use, under this <a href="licence.html">licence</a>.<br>The source code is not published.</p></footer>
+  </div>
+  <dialog class="image-dialog" aria-label="Extension illustration"><div class="dialog-toolbar"><p>Gallowmay · <span id="dialog-caption">Extensions</span></p><div class="dialog-actions"><button type="button" class="dialog-zoom" aria-pressed="false">Zoom in</button><button type="button" class="dialog-close" aria-label="Close illustration"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div></div><div class="dialog-image"></div><p class="dialog-credit" hidden></p><p class="dialog-hint">Use × or Escape to close</p></dialog>
+</body>
+</html>

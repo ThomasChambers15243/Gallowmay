@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+<title id="title">A shared project, with room for your own work</title>
+<desc id="desc">An original illustration of a fictional Methods reading group package and an update review. New references and notes arrive while personal edits stay.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#254d3d}.muted{fill:#607068}.serif{font-family:Georgia,'Times New Roman',serif}.small{font-size:20px}.label{font-size:22px}.heading{font-size:28px}.card{fill:#fff;stroke:#cad7ca;stroke-width:1.5}.line{fill:none;stroke:#7f9b7b;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}</style>
+
+<rect width="640" height="360" fill="#eef2e9"/>
+<rect x="36" y="42" width="249" height="278" rx="15" fill="#dfeadb" stroke="#bfd0b8"/>
+<path d="M62 68h45l13 13h138v52H62Z" fill="#fff" stroke="#adbfaa" stroke-width="1.5"/>
+<path d="M85 101h79m-79 12h114" stroke="#9bb194" stroke-width="3" stroke-linecap="round"/>
+<text x="62" y="178" class="serif heading">Methods</text>
+<text x="62" y="213" class="serif heading">reading group</text>
+<rect x="62" y="253" width="72" height="39" rx="19" fill="#fff"/><text x="98" y="280" text-anchor="middle" class="label">v1</text>
+<path d="M149 273h36m-8-6 8 6-8 6" fill="none" stroke="#7f9b7b" stroke-width="2.5"/>
+<rect x="200" y="253" width="61" height="39" rx="19" fill="#254d3d"/><text x="230" y="280" text-anchor="middle" class="label" style="fill:#fff">v2</text>
+<rect x="308" y="72" width="298" height="229" rx="14" class="card"/>
+<text x="333" y="115" class="label">Review what changed</text>
+<path d="M332 135H581" stroke="#dce4dc"/>
+<circle cx="342" cy="164" r="11" fill="#e8f0e7"/><path d="M337 164h10m-5-5v10" stroke="#254d3d" stroke-width="2"/>
+<text x="365" y="172" class="small">New references</text>
+<circle cx="342" cy="210" r="11" fill="#e8f0e7"/><path d="M337 210h10m-5-5v10" stroke="#254d3d" stroke-width="2"/>
+<text x="365" y="218" class="small">Reading notes</text>
+<path d="m334 263 6 6 12-15" fill="none" stroke="#6a8861" stroke-width="2.5" stroke-linecap="round"/>
+<text x="365" y="269" class="small">Your edits stay</text>
+
+</svg>

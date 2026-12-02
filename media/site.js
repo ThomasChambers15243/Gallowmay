@@ -43,7 +43,8 @@ initialiseTabs(document.querySelector('.library-tabs'));
 initialiseTabs(document.querySelector('.source-tabs'));
 initialiseTabs(document.querySelector('.thinking-tabs'));
 initialiseTabs(document.querySelector('.viewer-controls'));
-document.querySelector('.tour-instruction').hidden = false;
+const tourInstruction = document.querySelector('.tour-instruction');
+if (tourInstruction) tourInstruction.hidden = false;
 
 const dialog = document.querySelector('.image-dialog');
 if (dialog && typeof dialog.showModal === 'function') {
@@ -63,7 +64,7 @@ if (dialog && typeof dialog.showModal === 'function') {
       const image = figure.querySelector('img').cloneNode();
       image.removeAttribute('loading');
       dialog.querySelector('.dialog-image').replaceChildren(image);
-      dialog.querySelector('#dialog-caption').textContent = figure.querySelector('strong')?.textContent || 'Paper viewer';
+      dialog.querySelector('#dialog-caption').textContent = figure.dataset.caption || figure.querySelector('strong')?.textContent || 'Paper viewer';
       const credit = figure.querySelector('.image-credit');
       const dialogCredit = dialog.querySelector('.dialog-credit');
       dialogCredit.replaceChildren(...(credit ? [...credit.childNodes].map(node => node.cloneNode(true)) : []));

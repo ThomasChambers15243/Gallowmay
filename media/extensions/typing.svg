@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+<title id="title">Practise on your own words</title>
+<desc id="desc">An original practice sentence, with completed text in green and the remaining text in grey, above a few simple keyboard keys. No measured performance is implied.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#254d3d}.muted{fill:#607068}.serif{font-family:Georgia,'Times New Roman',serif}.small{font-size:20px}.label{font-size:22px}.heading{font-size:28px}.card{fill:#fff;stroke:#cad7ca;stroke-width:1.5}.line{fill:none;stroke:#7f9b7b;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}</style>
+
+<rect width="640" height="360" fill="#e8f0e7"/>
+<rect x="32" y="32" width="576" height="199" rx="15" class="card"/>
+<text x="58" y="69" class="small muted">A passage from your notes</text>
+<text x="58" y="119" class="serif" font-size="30">A good question gives</text>
+<rect x="57" y="134" width="3" height="34" rx="1.5" fill="#a57657"/>
+<text x="65" y="160" class="serif muted" font-size="30">the next experiment</text>
+<text x="58" y="201" class="serif muted" font-size="30">somewhere to begin.</text>
+<g fill="#f9fbf8" stroke="#bdcdb8" stroke-width="1.5">
+<rect x="72" y="261" width="53" height="52" rx="9"/><rect x="136" y="261" width="53" height="52" rx="9"/><rect x="200" y="261" width="53" height="52" rx="9"/>
+<rect x="264" y="261" width="53" height="52" rx="9"/><rect x="328" y="261" width="53" height="52" rx="9" fill="#254d3d"/><rect x="392" y="261" width="53" height="52" rx="9"/><rect x="456" y="261" width="111" height="52" rx="9"/>
+</g>
+<g text-anchor="middle" font-size="24"><text x="98" y="295">q</text><text x="162" y="295">w</text><text x="226" y="295">e</text><text x="290" y="295">r</text><text x="354" y="295" style="fill:#fff">t</text><text x="418" y="295">y</text></g>
+<path d="M483 288h57m-49-6-8 6 8 6" fill="none" stroke="#607068" stroke-width="2" stroke-linecap="round"/>
+
+</svg>

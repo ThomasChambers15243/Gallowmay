@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">New papers from the sources you follow</title>
+  <desc id="desc">An original illustration of an inbox gathering new papers from an arXiv category, a followed person and a watched reference. No real articles or feed content are reproduced.</desc>
+  <rect width="640" height="360" fill="#eef2e9"/>
+  <path d="M145 111v19q0 20 20 20h310q20 0 20-20v-19M320 111v77" fill="none" stroke="#9bad91" stroke-width="2.5"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" text-anchor="middle" font-size="20" fill="#254d3d">
+    <rect x="43" y="36" width="198" height="75" rx="12" fill="#fff" stroke="#cad7ca" stroke-width="1.5"/>
+    <text x="142" y="68">An arXiv</text><text x="142" y="94">category</text>
+    <rect x="255" y="36" width="130" height="75" rx="12" fill="#fff" stroke="#cad7ca" stroke-width="1.5"/>
+    <text x="320" y="68">A person</text><text x="320" y="94">you follow</text>
+    <rect x="399" y="36" width="198" height="75" rx="12" fill="#fff" stroke="#cad7ca" stroke-width="1.5"/>
+    <text x="498" y="68">A reference</text><text x="498" y="94">you watch</text>
+  </g>
+  <rect x="94" y="183" width="452" height="137" rx="13" fill="#fff" stroke="#cad7ca" stroke-width="1.5"/>
+  <path d="M95 225h450" stroke="#e2e8df" stroke-width="1.5"/>
+  <text x="116" y="212" font-family="Georgia, serif" font-size="25" fill="#254d3d">Your reading inbox</text>
+  <g fill="none" stroke="#597b59" stroke-width="2" stroke-linecap="round">
+    <path d="M117 249h14v18h-14zM121 254h6m-6 5h6"/>
+    <path d="M117 282h14v18h-14zM121 287h6m-6 5h6"/>
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="21" fill="#254d3d">
+    <text x="146" y="265">New work to explore</text>
+    <text x="146" y="298">Another thread to follow</text>
+  </g>
+  <circle cx="516" cy="206" r="6" fill="#9bb38b"/>
+  <path d="m311 174 9 10 9-10" fill="none" stroke="#78977d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

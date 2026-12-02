@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+<title id="title">Your tools, connected locally</title>
+<desc id="desc">An original diagram of a writing tool and a local script reaching the same Gallowmay library, within the boundary of one computer.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#254d3d}.muted{fill:#607068}.serif{font-family:Georgia,'Times New Roman',serif}.small{font-size:20px}.label{font-size:22px}.heading{font-size:28px}.card{fill:#fff;stroke:#cad7ca;stroke-width:1.5}.line{fill:none;stroke:#7f9b7b;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}</style>
+
+<rect width="640" height="360" fill="#e8f0e7"/>
+<rect x="20" y="20" width="600" height="320" rx="25" fill="#eef2e9" stroke="#adbfaa" stroke-width="1.5" stroke-dasharray="7 7"/>
+<path d="M219 105c82 0 54 75 149 75M219 255c82 0 54-75 149-75" class="line"/>
+<rect x="38" y="62" width="181" height="86" rx="12" class="card"/>
+<path d="M61 87h28m-28 9h38m-38 9h23" stroke="#7f9b7b" stroke-width="3" stroke-linecap="round"/>
+<text x="60" y="132" class="label">Writing tool</text>
+<rect x="38" y="212" width="181" height="86" rx="12" class="card"/>
+<path d="m71 232-9 8 9 8m18-16 9 8-9 8m-8-18-4 20" fill="none" stroke="#7f9b7b" stroke-width="2.5" stroke-linecap="round"/>
+<text x="60" y="282" class="label">Local script</text>
+<circle cx="303" cy="180" r="8" fill="#254d3d"/>
+<rect x="368" y="116" width="226" height="128" rx="15" fill="#254d3d"/>
+<path d="M394 142h28l9 9h131v66H394Z" fill="none" stroke="#bcd1b3" stroke-width="2"/>
+<text x="481" y="191" text-anchor="middle" class="heading" style="fill:#fff">Gallowmay</text>
+<text x="369" y="284" class="small muted">One library to work from</text>
+<rect x="248" y="8" width="146" height="29" fill="#e8f0e7"/>
+<text x="320" y="29" text-anchor="middle" class="small">This computer</text>
+
+</svg>
