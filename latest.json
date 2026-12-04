@@ -1,17 +1,17 @@
 {
-  "version": "0.9.0",
-  "pub_date": "2026-11-25T12:00:34.000Z",
-  "notes": "https://thomaschambers15243.github.io/Gallowmay/whats-new.html#0-9-0",
+  "version": "0.9.1",
+  "pub_date": "2026-12-04T11:13:16.000Z",
+  "notes": "https://thomaschambers15243.github.io/Gallowmay/whats-new.html#0-9-1",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/ThomasChambers15243/Gallowmay/releases/download/v0.9.0/Gallowmay_0.9.0_x64-setup.exe",
-      "size": 11589466,
-      "sha256": "9e679134bcf3ab06115519a0fa9540768b3d590571f4a5bc79d097f0fbd8f838"
+      "url": "https://github.com/ThomasChambers15243/Gallowmay/releases/download/v0.9.1/Gallowmay_0.9.1_x64-setup.exe",
+      "size": 12597924,
+      "sha256": "5af993362226460ddb1dfa5095ed74bb3989bb9c654ff98936e4f4d405a77996"
     },
     "darwin-universal": {
-      "url": "https://github.com/ThomasChambers15243/Gallowmay/releases/download/v0.9.0/Gallowmay_0.9.0_macOS.dmg",
-      "size": 32128311,
-      "sha256": "cf702f260f7e92cf44afb61aa17d8d993f154ad5aae971b87735d3d24677de25"
+      "url": "https://github.com/ThomasChambers15243/Gallowmay/releases/download/v0.9.1/Gallowmay_0.9.1_macOS.dmg",
+      "size": 34178885,
+      "sha256": "52d4fc6ca45657b5d68796c16be044a69d1dcd37e09eac7316c86fae26d277c1"
     }
   }
 }
